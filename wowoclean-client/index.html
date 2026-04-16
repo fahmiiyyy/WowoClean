@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WowoClean</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <style>
+        body {
+            font-family: Arial;
+            background: #caf0f8;
+        }
+        h1 {
+            color: #03045e;
+        }
+        .card {
+            background: #90e0ef;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        button {
+            background: #0077b6;
+            color: white;
+            border: none;
+            padding: 5px;
+            margin-top: 5px;
+        }
+        input {
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="notif" style="
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #0077b6;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+    display: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    font-weight: bold;
+">
+</div>
+
+<h1>WowoClean</h1>
+<h3>Total Muatan: <span id="total">0</span> kg</h3>
+
+<h2>Tambah Container</h2>
+<input id="cid" placeholder="Container ID">
+<div id="err_id"></div>
+
+<input id="type" placeholder="Waste Type">
+<div id="err_type"></div>
+
+<input id="weight" placeholder="Weight">
+<div id="err_weight"></div>
+
+<button onclick="add()">Tambah</button>
+
+<h2>Data Container</h2>
+<div id="list"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
